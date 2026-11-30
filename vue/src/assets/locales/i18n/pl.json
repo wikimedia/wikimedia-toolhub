@@ -117,7 +117,7 @@
 	"developerdocsurl": "Adres URL dokumentacji dla programistów",
 	"developerdocumentation": "Dokumentacja dla programistów",
 	"developersettings": "Ustawienia programisty",
-	"developersettings-appregistersuccesstext": "Sukces! Aplikacja '$1' została zarejestrowana. Koniecznie skopiuj teraz swój tajny klucz klienta. Nie będziesz go już mógł zobaczyć ponownie.",
+	"developersettings-appregistersuccesstext": "Sukces! Aplikacja „$1” została zarejestrowana. Koniecznie skopiuj teraz swój tajny klucz klienta. Nie będziesz go już móc zobaczyć ponownie.",
 	"developersettings-appupdateerror": "Wystąpił błąd podczas zmiany danych aplikacji o identyfikatorze klienta '$1'",
 	"developersettings-appupdatesuccess": "Zmieniono aplikację z identyfikatorem klienta '$1'!",
 	"developersettings-noauthorizedappsfoundtext": "Nie udzieliłeś żadnej aplikacji klienckiej zezwolenia na korzystanie z Twojego konta",
