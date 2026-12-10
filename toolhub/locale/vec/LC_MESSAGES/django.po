@@ -1,0 +1,1512 @@
+# Translation of Toolhub - Backend to Venetian (vèneto)
+# Exported from translatewiki.net
+#
+# Author: Vajotwo
+msgid ""
+msgstr ""
+""
+"PO-Revision-Date: 2026-12-10 12:04:40+0000\n"
+"X-POT-Import-Date: 2022-12-13 23:30:22+0000\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: vec\n"
+"Project-Id-Version: Toolhub - Backend\n"
+"Report-Msgid-Bugs-To: translatewiki.net\n"
+"X-Translation-Project: translatewiki.net <https://translatewiki.net>\n"
+"X-Generator: MediaWiki 1.48.0-alpha; Translate 2026-09-08\n"
+"Plural-Forms: nplurals=3; plural=(n == 1) ? 0 : ((n != 0 && n%1000000 == 0) ? 1 : 2);\n"
+
+#: toolhub/apps/auditlog/apps.py:26
+msgid "Audit log"
+msgstr "Registro de controło"
+
+#: toolhub/apps/auditlog/models.py:94
+msgid "created"
+msgstr "creà"
+
+#: toolhub/apps/auditlog/models.py:95
+msgid "updated"
+msgstr "ajornà"
+
+#: toolhub/apps/auditlog/models.py:96
+msgid "deleted"
+msgstr "cancełà"
+
+#: toolhub/apps/auditlog/models.py:97
+msgid "added to"
+msgstr "xontà a"
+
+#: toolhub/apps/auditlog/models.py:98
+msgid "removed from"
+msgstr "cavà da"
+
+#: toolhub/apps/auditlog/models.py:99
+msgid "hid"
+msgstr "sconto"
+
+#: toolhub/apps/auditlog/models.py:100
+msgid "revealed"
+msgstr "mostrà"
+
+#: toolhub/apps/auditlog/models.py:101
+msgid "patrolled"
+msgstr "controłà"
+
+#: toolhub/apps/auditlog/models.py:102
+msgid "featured"
+msgstr "in evidensa"
+
+#: toolhub/apps/auditlog/models.py:103
+msgid "unfeatured"
+msgstr "cavà da l’evidensa"
+
+#: toolhub/apps/auditlog/models.py:108
+msgid "timestamp"
+msgstr "data e ora"
+
+#: toolhub/apps/auditlog/models.py:116
+msgid "user"
+msgstr "utensa"
+
+#: toolhub/apps/auditlog/models.py:124
+msgid "content type"
+msgstr "tipo de contenuto"
+
+#: toolhub/apps/auditlog/models.py:130
+msgid "object id"
+msgstr "id de l’ojeto"
+
+#: toolhub/apps/auditlog/models.py:137
+msgid "object pk"
+msgstr "ciave primaria de l’ojeto"
+
+#: toolhub/apps/auditlog/models.py:142
+msgid "action"
+msgstr "asion"
+
+#: toolhub/apps/auditlog/models.py:156
+msgid "auditlog entry"
+msgstr "voze del registro de controło"
+
+#: toolhub/apps/auditlog/models.py:157
+msgid "auditlog entries"
+msgstr "vozi del registro de controło"
+
+#: toolhub/apps/auditlog/schema.py:22 toolhub/apps/auditlog/serializers.py:83
+msgid "Event parameters"
+msgstr "Paràmetri de l’avenimento"
+
+#: toolhub/apps/auditlog/schema.py:26
+msgid "Revision created by edit action"
+msgstr "Revision creà da l’asion de canbiamento"
+
+#: toolhub/apps/auditlog/schema.py:31
+msgid "Has the revision been marked as hidden?"
+msgstr "Ła revision ła xe stà segnà cofà sconta?"
+
+#: toolhub/apps/auditlog/schema.py:36
+msgid "Has the revision been reviewed by a patroller?"
+msgstr "Ła revision ła xe stà controłà da na utensa co permisi de controło?"
+
+#: toolhub/apps/auditlog/schema.py:41
+msgid "Name of tool related to the change"
+msgstr "Nome del strumento cołegà al canbiamento"
+
+#: toolhub/apps/auditlog/schema.py:46
+msgid "Identity of user related to the change"
+msgstr "Identità de l’utensa cołegà al canbiamento"
+
+#: toolhub/apps/auditlog/schema.py:59
+msgid "Tool list related to the change"
+msgstr "Łista de strumenti cołegà al canbiamento"
+
+#: toolhub/apps/auditlog/serializers.py:35
+msgid "Event action"
+msgstr "Asion de l’avenimento"
+
+#: toolhub/apps/auditlog/serializers.py:51
+msgid "Event target"
+msgstr "Destinasion de l’avenimento"
+
+#: toolhub/apps/auditlog/serializers.py:102
+msgid "Audit log entry"
+msgstr "Voze del registro de controło"
+
+#: toolhub/apps/auditlog/views.py:57
+msgid "Only show logs for the given action types."
+msgstr "Mostra soło i registri par i tipi de asion indicà."
+
+#: toolhub/apps/auditlog/views.py:67
+msgid "Only show logs for the given target type."
+msgstr "Mostra soło i registri par el tipo de destinasion indicà."
+
+#: toolhub/apps/auditlog/views.py:73
+msgid "Only show logs occurring before the given date and time."
+msgstr "Mostra soło i registri dei avenimenti capità prima de ła data e l’ora indicàe."
+
+#: toolhub/apps/auditlog/views.py:79
+msgid "Only show logs occurring after the given date and time."
+msgstr "Mostra soło i registri dei avenimenti capità dopo ła data e l’ora indicàe."
+
+#: toolhub/apps/auditlog/views.py:84
+msgid "Only show logs for the given user."
+msgstr "Mostra soło i registri par l’utensa indicà."
+
+#: toolhub/apps/auditlog/views.py:90
+msgid "List all log entries."
+msgstr "Mostra tute łe vozi del registro."
+
+#: toolhub/apps/auditlog/views.py:93
+msgid "Info for a specific log entry."
+msgstr "Informasion su na voze spesìfega del registro."
+
+#: toolhub/apps/crawler/apps.py:26
+msgid "Toolinfo web crawler"
+msgstr "Crawler web de toolinfo"
+
+#: toolhub/apps/crawler/serializers.py:31
+msgid "A URL that has been registered for crawling"
+msgstr "Un URL che el xe stà registrà par èsar esplorà dal crawler"
+
+#: toolhub/apps/crawler/serializers.py:44
+msgid "A URL to crawl"
+msgstr "Un URL da esplorar col crawler"
+
+#: toolhub/apps/crawler/serializers.py:55
+msgid "Information about a single URL processed during a crawler run"
+msgstr "Informasion su un sìngoło URL ełaborà durante na esecusion del crawler"
+
+#: toolhub/apps/crawler/serializers.py:78
+msgid "Summary of a single run of the crawler."
+msgstr "Resoconto de na sìngoła esecusion del crawler."
+
+#: toolhub/apps/crawler/views.py:42
+msgid "Register a new URL for crawling."
+msgstr "Registra un URL novo da esplorar col crawler."
+
+#: toolhub/apps/crawler/views.py:46
+msgid "Information about a specific crawled URL."
+msgstr "Informasion su un URL spesìfego esplorà dal crawler."
+
+#: toolhub/apps/crawler/views.py:55
+msgid "Unregister a URL."
+msgstr "Anuła ła registrasion de un URL."
+
+#: toolhub/apps/crawler/views.py:58
+msgid "List all crawled URLs."
+msgstr "Mostra tuti i URL esplorà dal crawler."
+
+#: toolhub/apps/crawler/views.py:85
+msgid "Get URLs created by the current user."
+msgstr "Otien i URL creà da l’utensa corente."
+
+#: toolhub/apps/crawler/views.py:104
+msgid "List all historic crawler runs."
+msgstr "Mostra tute łe esecusion passàe del crawler."
+
+#: toolhub/apps/crawler/views.py:107
+msgid "Info for a specific crawler run."
+msgstr "Informasion su na esecusion spesìfega del crawler."
+
+#: toolhub/apps/crawler/views.py:136
+msgid "List all urls crawled in a run."
+msgstr "Mostra tuti i URL esplorà durante na esecusion del crawler."
+
+#: toolhub/apps/crawler/views.py:139
+msgid "Info for a specific url crawled in a run."
+msgstr "Informasion su un URL spesìfego esplorà dal crawler durante na esecusion."
+
+#: toolhub/apps/lists/apps.py:26 toolhub/apps/toolinfo/models.py:742
+msgid "Lists"
+msgstr "Łiste"
+
+#: toolhub/apps/lists/models.py:43
+msgid "Title of this list"
+msgstr "Tìtoło de sta łista"
+
+#: toolhub/apps/lists/models.py:49
+msgid "Description of the list's theme or contents."
+msgstr "Descrision del tema o dei contenuti de ła łista."
+
+#: toolhub/apps/lists/models.py:61
+msgid "A link to a Wikimedia Commons file description page for an icon that depicts the list."
+msgstr "Un łigamento a na pàjina de descrision de un file de Wikimedia Commons par na icona che raprezenta ła łista."
+
+#: toolhub/apps/lists/models.py:68
+msgid "If true, this list is a collection of the owning user's 'favorite' tools."
+msgstr "Se vero, sta łista ła xe na racołta dei strumenti preferìi de l’utensa che ła possiede."
+
+#: toolhub/apps/lists/models.py:74
+msgid "If true, this list is visible to everyone."
+msgstr "Se vero, sta łista ła xe vizìbiłe a tuti."
+
+#: toolhub/apps/lists/models.py:78
+msgid "If true, this list has been marked as featured."
+msgstr "Se vero, sta łista ła xe stà mesa in evidensa."
+
+#: toolhub/apps/lists/models.py:90
+msgid "List of the names of the tools in this list."
+msgstr "Łista dei nomi dei strumenti in sta łista."
+
+#: toolhub/apps/lists/models.py:169
+msgid "Position of this tool in the list."
+msgstr "Pozision de sto strumento inte ła łista."
+
+#: toolhub/apps/lists/serializers.py:49
+msgid "List of tools metadata."
+msgstr "Łista dei metadati dei strumenti."
+
+#: toolhub/apps/lists/serializers.py:92
+msgid "Create or update a list."
+msgstr "Crea o ajorna na łista."
+
+#: toolhub/apps/lists/serializers.py:100 toolhub/apps/lists/serializers.py:210
+msgid "List of tool names."
+msgstr "Łista dei nomi dei strumenti."
+
+#: toolhub/apps/lists/serializers.py:202
+msgid "Historic revision of a list for generating diffs."
+msgstr "Revision stòrega de na łista par zenarar łe difarense."
+
+#: toolhub/apps/lists/serializers.py:231
+msgid "Historic revision of a list."
+msgstr "Revision stòrega de na łista."
+
+#: toolhub/apps/lists/serializers.py:266
+msgid "Tool list revision."
+msgstr "Revision de ła łista dei strumenti."
+
+#: toolhub/apps/lists/serializers.py:274
+msgid "Tool list revision detail."
+msgstr "Detaji de ła revision de ła łista de strumenti."
+
+#: toolhub/apps/lists/serializers.py:296
+msgid "Tool list revision difference."
+msgstr "Difarensa tra revision de ła łista de strumenti."
+
+#: toolhub/apps/lists/serializers.py:301
+#: toolhub/apps/toolinfo/serializers.py:383
+msgid "Revision to apply changes to."
+msgstr "Revision a cui aplicar i canbiamenti."
+
+#: toolhub/apps/lists/serializers.py:305
+#: toolhub/apps/toolinfo/serializers.py:387
+msgid "Revision after applying changes."
+msgstr "Revision dopo aver aplicà i canbiamenti."
+
+#: toolhub/apps/lists/serializers.py:309
+msgid "Add a favorite tool."
+msgstr "Xonta un strumento ai preferìi."
+
+#: toolhub/apps/lists/serializers.py:314
+msgid "Tool name."
+msgstr "Nome del strumento."
+
+#: toolhub/apps/lists/validators.py:36
+#, python-format
+msgid "Duplicate values in list: %(duplicates)s"
+msgstr "Vałori dupłegà inte ła łista: %(duplicates)s"
+
+#: toolhub/apps/lists/validators.py:55
+#, python-format
+msgid "Unknown tool: %(names)s"
+msgid_plural "Unknown tools: %(names)s"
+msgstr[0] "Strumento desconosùo: %(names)s"
+msgstr[1] "Strumenti desconosùi: %(names)s"
+msgstr[2] "Strumenti desconosùi: %(names)s"
+
+#: toolhub/apps/lists/validators.py:74
+#, python-format
+msgid "Tool %(name)s is already favorited."
+msgstr "El strumento %(name)s el xe za inte i preferìi."
+
+#: toolhub/apps/lists/views.py:68
+msgid "Only show lists that are featured."
+msgstr "Mostra soło łe łiste in evidensa."
+
+#: toolhub/apps/lists/views.py:73
+msgid "Only show lists that are published."
+msgstr "Mostra soło łe łiste publegàe."
+
+#: toolhub/apps/lists/views.py:78
+msgid "Only show lists created by the given user."
+msgstr "Mostra soło łe łiste creàe da l’utensa indicà."
+
+#: toolhub/apps/lists/views.py:84
+msgid "Create a new list of tools."
+msgstr "Crea na łista nova de strumenti."
+
+#: toolhub/apps/lists/views.py:89
+msgid "Details of a specific list of tools."
+msgstr "Detaji de na łista spesìfega de strumenti."
+
+#: toolhub/apps/lists/views.py:93
+msgid "Update a list of tools."
+msgstr "Ajorna na łista de strumenti."
+
+#: toolhub/apps/lists/views.py:101
+msgid "Delete a list of tools."
+msgstr "Canceła na łista de strumenti."
+
+#: toolhub/apps/lists/views.py:104
+msgid "List all lists of tools."
+msgstr "Mostra tute łe łiste de strumenti."
+
+#: toolhub/apps/lists/views.py:140
+msgid "Mark a list as featured."
+msgstr "Meti na łista in evidensa."
+
+#: toolhub/apps/lists/views.py:168
+msgid "Remove featured flag from a list."
+msgstr "Cava el contrasegno de evidensa da na łista."
+
+#: toolhub/apps/lists/views.py:200
+msgid "A unique integer value identifying this toollist."
+msgstr "Un vałor intero ùnego che identìfega sta łista de strumenti."
+
+#: toolhub/apps/lists/views.py:206 toolhub/apps/toolinfo/views.py:175
+msgid "Get revision information."
+msgstr "Otien informasion su ła revision."
+
+#: toolhub/apps/lists/views.py:211 toolhub/apps/toolinfo/views.py:180
+msgid "List revisions."
+msgstr "Mostra łe revision."
+
+#: toolhub/apps/lists/views.py:216 toolhub/apps/toolinfo/views.py:185
+msgid "Compare two revisions to find difference."
+msgstr "Confronta do revision par catar ła difarensa."
+
+#: toolhub/apps/lists/views.py:224 toolhub/apps/toolinfo/views.py:193
+msgid "A unique integer value identifying version to diff against."
+msgstr "Un vałor intero ùnego che identìfega ła version da confrontar."
+
+#: toolhub/apps/lists/views.py:232
+msgid "Restore the list to this revision."
+msgstr "Riprìstina ła łista a sta revision."
+
+#: toolhub/apps/lists/views.py:239 toolhub/apps/toolinfo/views.py:209
+msgid "Undo all changes made between two revisions."
+msgstr "Anuła tuti i canbiamenti fati tra do revision."
+
+#: toolhub/apps/lists/views.py:247 toolhub/apps/toolinfo/views.py:217
+msgid "A unique integer value identifying version to undo until."
+msgstr "Un vałor intero ùnego che identìfega ła version fin a cui anułar i canbiamenti."
+
+#: toolhub/apps/lists/views.py:255 toolhub/apps/toolinfo/views.py:226
+msgid "Hide revision text and edit summary from users."
+msgstr "Scondi a łe utensa el testo de ła revision e l’ogjeto del canbiamento."
+
+#: toolhub/apps/lists/views.py:261 toolhub/apps/toolinfo/views.py:232
+msgid "Reveal a previously hidden revision."
+msgstr "Rendi vizìbiłe na revision sconta in presedensa."
+
+#: toolhub/apps/lists/views.py:267 toolhub/apps/toolinfo/views.py:238
+msgid "Mark a revision as patrolled."
+msgstr "Segna na revision cofà controłà."
+
+#: toolhub/apps/lists/views.py:369 toolhub/apps/toolinfo/views.py:364
+#, python-format
+msgid "Revert to revision %(rev_id)s dated %(datetime)s by %(user)s"
+msgstr "Torna a ła revision %(rev_id)s del %(datetime)s de %(user)s"
+
+#: toolhub/apps/lists/views.py:410 toolhub/apps/toolinfo/views.py:398
+#, python-format
+msgid "Undo revisions from %(first_id)s to %(last_id)s"
+msgstr "Anuła łe revision da %(first_id)s a %(last_id)s"
+
+#: toolhub/apps/lists/views.py:520 toolhub/apps/toolinfo/views.py:169
+msgid "Unique identifier for this tool."
+msgstr "Identifegador ùnego de sto strumento."
+
+#: toolhub/apps/lists/views.py:526
+msgid "Add a tool to favorites."
+msgstr "Xonta un strumento ai preferìi."
+
+#: toolhub/apps/lists/views.py:531
+msgid "Check to see if a tool is in favorites."
+msgstr "Controła se un strumento el xe inte i preferìi."
+
+#: toolhub/apps/lists/views.py:537
+msgid "Remove a tool from favorites."
+msgstr "Cava un strumento dai preferìi."
+
+#: toolhub/apps/lists/views.py:543
+msgid "Personal favorites."
+msgstr "Preferìi personałi."
+
+#: toolhub/apps/oauth2/apps.py:26
+msgid "OAuth 2.0 Authorization server API"
+msgstr "API del server de autorizasion OAuth 2.0"
+
+#: toolhub/apps/oauth2/serializers.py:30
+msgid "OAuth Client application."
+msgstr "Ap client OAuth."
+
+#: toolhub/apps/oauth2/serializers.py:37
+msgid "Application name"
+msgstr "Nome de l’ap"
+
+#: toolhub/apps/oauth2/serializers.py:38
+msgid "Something users will recognize and trust"
+msgstr "Còcossa che łe utensa łe riconosarà e de cui łe se fidarà"
+
+#: toolhub/apps/oauth2/serializers.py:43 toolhub/apps/oauth2/serializers.py:99
+msgid "Authorization callback URL"
+msgstr "URL de callback de l’autorizasion"
+
+#: toolhub/apps/oauth2/serializers.py:44 toolhub/apps/oauth2/serializers.py:100
+msgid "The application's callback URL."
+msgstr "L’URL de callback de l’ap."
+
+#: toolhub/apps/oauth2/serializers.py:49
+msgid "Public identifier for this application"
+msgstr "Identifegador pùblego de sta ap"
+
+#: toolhub/apps/oauth2/serializers.py:66
+msgid "OAuth Client application registration."
+msgstr "Registrasion de na ap client OAuth."
+
+#: toolhub/apps/oauth2/serializers.py:74
+msgid "Secret known only to the application and the authorization server"
+msgstr "Segreto conosùo soło da l’ap e dal server de autorizasion"
+
+#: toolhub/apps/oauth2/serializers.py:92
+msgid "OAuth Client application update."
+msgstr "Ajorna na ap client OAuth."
+
+#: toolhub/apps/oauth2/serializers.py:117
+msgid "Authorized OAuth client application."
+msgstr "Ap client OAuth autorizà."
+
+#: toolhub/apps/oauth2/views.py:39
+msgid "List all client applications."
+msgstr "Mostra tute łe ap client."
+
+#: toolhub/apps/oauth2/views.py:42
+msgid "Info for a client application."
+msgstr "Informasion su na ap client."
+
+#: toolhub/apps/oauth2/views.py:45
+msgid "Register a new client application."
+msgstr "Registra na nova ap client."
+
+#: toolhub/apps/oauth2/views.py:53
+msgid "Update a client application."
+msgstr "Ajorna na ap client."
+
+#: toolhub/apps/oauth2/views.py:57
+msgid "Delete a client application."
+msgstr "Canceła na ap client."
+
+#: toolhub/apps/oauth2/views.py:91
+msgid "List applications authorized by the current user."
+msgstr "Mostra łe ap autorizàe da l’utensa corente."
+
+#: toolhub/apps/oauth2/views.py:94
+msgid "Info for an authorized application."
+msgstr "Informasion su na ap autorizà."
+
+#: toolhub/apps/oauth2/views.py:106
+msgid "Revoke an application authorization."
+msgstr "Revoca l’autorizasion de na ap."
+
+#: toolhub/apps/search/apps.py:26
+msgid "Search"
+msgstr "Serca"
+
+#: toolhub/apps/search/schema.py:28
+msgid "Faceted classification"
+msgstr "Clasifegasion a fasete"
+
+#: toolhub/apps/search/schema.py:70 toolhub/apps/search/views.py:62
+msgid "Search string"
+msgstr "Stringa de reserca"
+
+#: toolhub/apps/search/schema.py:95
+#, python-format
+msgid "Search in %(fields)s"
+msgstr "Serca in %(fields)s"
+
+#: toolhub/apps/search/schema.py:97
+#, optional
+msgid ", "
+msgstr ""
+
+#: toolhub/apps/search/schema.py:182
+msgid "Field to use when ordering results."
+msgstr "Canpo da doparar par ordenar i rizultati."
+
+#: toolhub/apps/search/serializers.py:47 toolhub/apps/search/serializers.py:72
+msgid "Tool search results"
+msgstr "Rizultati de ła reserca dei strumenti"
+
+#: toolhub/apps/search/serializers.py:61
+msgid "Tool autocomplete results"
+msgstr "Rizultati del conpletamento automàtego dei strumenti"
+
+#: toolhub/apps/search/serializers.py:86
+msgid "ToolList autocomplete results"
+msgstr "Rizultati del conpletamento automàtego de ToolList"
+
+#: toolhub/apps/search/views.py:123
+msgid "Autocomplete for tools."
+msgstr "Conpletamento automàtego par i strumenti."
+
+#: toolhub/apps/search/views.py:157
+msgid "Faceted search for tools."
+msgstr "Reserca a fasete de strumenti."
+
+#: toolhub/apps/search/views.py:276
+msgid "Autocomplete for toollists."
+msgstr "Conpletamento automàtego par łe łiste de strumenti."
+
+#: toolhub/apps/search/views.py:316
+msgid "Full text search for toollists."
+msgstr "Reserca inte el testo intiero de łe łiste de strumenti."
+
+#: toolhub/apps/toolinfo/apps.py:26
+msgid "Toolinfo"
+msgstr "Toolinfo"
+
+#: toolhub/apps/toolinfo/models.py:67
+msgid "web app"
+msgstr "ap web"
+
+#: toolhub/apps/toolinfo/models.py:68
+msgid "desktop app"
+msgstr "ap desktop"
+
+#: toolhub/apps/toolinfo/models.py:69
+msgid "bot"
+msgstr "bot"
+
+#: toolhub/apps/toolinfo/models.py:70
+msgid "gadget"
+msgstr "acesòrio"
+
+#: toolhub/apps/toolinfo/models.py:71
+msgid "user script"
+msgstr "script utensa"
+
+#: toolhub/apps/toolinfo/models.py:72
+msgid "command line tool"
+msgstr "strumento da łinea de comando"
+
+#: toolhub/apps/toolinfo/models.py:73
+msgid "coding framework"
+msgstr "framework de sviłupo"
+
+#: toolhub/apps/toolinfo/models.py:74
+msgid "lua module"
+msgstr "mòduło Lua"
+
+#: toolhub/apps/toolinfo/models.py:75
+msgid "template"
+msgstr "modeło"
+
+#: toolhub/apps/toolinfo/models.py:76
+msgid "other"
+msgstr "altro"
+
+#: toolhub/apps/toolinfo/models.py:82
+msgid "If true, the use of this tool is officially discouraged. The `replaced_by` parameter can be used to define a replacement."
+msgstr "Se vero, l’utilizo de sto strumento el xe uficiałmente desconsejà. El paràmetro `replaced_by` el poł èsar doparà par defenir un sostituto."
+
+#: toolhub/apps/toolinfo/models.py:92
+msgid "If this tool is deprecated, this parameter should be used to link to the replacement tool."
+msgstr "Se sto strumento el xe deprecà, sto paràmetro el dovarìa èsar doparà par cołegarse al strumento sostitutivo."
+
+#: toolhub/apps/toolinfo/models.py:99
+msgid "If true, this tool is unstable and can change or go offline at any time."
+msgstr "Se vero, sto strumento el xe instàbiłe e el poł canbiar o andar offline in cuałsiasi momento."
+
+#: toolhub/apps/toolinfo/models.py:107
+msgid "A string or array of strings describing the wiki(s) this tool can be used on. Use hostnames such as `zh.wiktionary.org`. Use asterisks as wildcards. For example, `*.wikisource.org` means 'this tool works on all Wikisource wikis.' `*` means 'this works on all wikis, including Wikimedia wikis.'"
+msgstr "Na stringa o na serie de stringhe che descrive i wiki su i cuałi se poł doparar sto strumento. Dòpara nomi host cofà `zh.wiktionary.org`. Dòpara asterischi cofà caràtari jòłi. Par exenpio, `*.wikisource.org` el vol dir 'sto strumento el funsiona su tuti i wiki de Wikisource.' `*` el vol dir 'sto strumento el funsiona su tuti i wiki, conpresi i wiki Wikimedia.'"
+
+#: toolhub/apps/toolinfo/models.py:125
+msgid "A link to a Wikimedia Commons file description page for an icon that depicts the tool."
+msgstr "Un łigamento a na pàjina de descrision de un file de Wikimedia Commons par na icona che raprezenta el strumento."
+
+#: toolhub/apps/toolinfo/models.py:133
+msgid "The language(s) the tool's interface has been translated into. Use ISO 639 language codes like `zh` and `scn`. If not defined it is assumed the tool is only available in English."
+msgstr "Ła łéngua o łe łéngue in cui ła interfasa del strumento ła xe stà tradota. Dòpara i còdexi de łéngua ISO 639 cofà `zh` e `scn`. Se no xe defenìe, se presume che el strumento el sipia disponìbiłe soło in ingleze."
+
+#: toolhub/apps/toolinfo/models.py:146
+msgid "The manner in which the tool is used. Select one from the list of options."
+msgstr "Ła maniera in cui el strumento el vien doparà. Sełesìona na opsion da ła łista."
+
+#: toolhub/apps/toolinfo/models.py:154
+msgid "A link to the repository where the tool code is hosted."
+msgstr "Un łigamento al depòzito ndove che el còdexe del strumento el xe ospità."
+
+#: toolhub/apps/toolinfo/models.py:161
+msgid "A link to the tool's API, if available."
+msgstr "Un łigamento a l’API del strumento, se disponìbiłe."
+
+#: toolhub/apps/toolinfo/models.py:167
+msgid "A link to the tool's developer documentation, if available."
+msgstr "Un łigamento a ła documentasion del strumento par i sviłupadori, se disponìbiłe."
+
+#: toolhub/apps/toolinfo/models.py:175
+msgid "A link to the tool's user documentation, if available."
+msgstr "Un łigamento a ła documentasion par łe utensa del strumento, se disponìbiłe."
+
+#: toolhub/apps/toolinfo/models.py:183
+msgid "A link to location where the tool's user can leave feedback."
+msgstr "Un łigamento al posto ndove che l’utensa del strumento ła poł łassar el so parer."
+
+#: toolhub/apps/toolinfo/models.py:191
+msgid "A link to the tool's privacy policy, if available."
+msgstr "Un łigamento a l’informativa su ła privacy del strumento, se disponìbiłe."
+
+#: toolhub/apps/toolinfo/models.py:200
+msgid "A link to the tool's translation interface."
+msgstr "Un łigamento a l’interfasa de tradusion del strumento."
+
+#: toolhub/apps/toolinfo/models.py:208
+msgid "A link to the tool's bug tracker on GitHub, Bitbucket, Phabricator, etc."
+msgstr "Un łigamento al registro dei bug del strumento su GitHub, Bitbucket, Phabricator, ecc."
+
+#: toolhub/apps/toolinfo/models.py:464
+#, python-format
+msgid "Changing %(key)s after initial object creation is not allowed"
+msgstr "Canbiar %(key)s dopo ła creasion inisiałe de l’ojeto no'l xe consentìo"
+
+#: toolhub/apps/toolinfo/models.py:504
+msgid "crawler"
+msgstr "crawler"
+
+#: toolhub/apps/toolinfo/models.py:505
+msgid "api"
+msgstr "api"
+
+#: toolhub/apps/toolinfo/models.py:513
+msgid "Unique identifier for this tool. Must be unique for every tool. It is recommended you prefix your tool names to reduce the risk of clashes."
+msgstr "Identifegador ùnego de sto strumento. El ga da èsar ùnego par ogni strumento. Se conseja de métarghe un prefiso ai nomi dei to strumenti par redùzar el risco de confliti."
+
+#: toolhub/apps/toolinfo/models.py:521
+msgid "Human readable tool name. Recommended limit of 25 characters."
+msgstr "Nome del strumento łezìbiłe da łe persone. Łìmite consejà de 25 caràtari."
+
+#: toolhub/apps/toolinfo/models.py:527
+msgid "A longer description of the tool. The recommended length for a description is 3-5 sentences."
+msgstr "Na descrision pì łonga del strumento. Ła łunghesa consejà de na descrision ła xe de 3-5 fraze."
+
+#: toolhub/apps/toolinfo/models.py:535
+msgid "A direct link to the tool or to instructions on how to use or install the tool."
+msgstr "Un łigamento direto al strumento o a łe istrusion su come dopararlo o instałarlo."
+
+#: toolhub/apps/toolinfo/models.py:549
+msgid "The primary tool developers."
+msgstr "I sviłupadori prinsipałi del strumento."
+
+#: toolhub/apps/toolinfo/models.py:557
+msgid "Longer than the full title but shorter than the description. It should add some additional context to the title."
+msgstr "Pì łongo del tìtoło conpleto ma pì curto de ła descrision. El dovarìa xontar un fià de contesto al tìtoło."
+
+#: toolhub/apps/toolinfo/models.py:566
+msgid "The project ID on OpenHub. Given a URL of https://openhub.net/p/foo, the project ID is `foo`."
+msgstr "L’ID del projeto su OpenHub. Dato un URL https://openhub.net/p/foo, l’ID del projeto el xe `foo`."
+
+#: toolhub/apps/toolinfo/models.py:575
+msgid "Alternate links to the tool or install documentation in different natural languages."
+msgstr "Łigamenti alternativi al strumento o a ła documentasion de instałasion in łéngue naturałi difarenti."
+
+#: toolhub/apps/toolinfo/models.py:586
+msgid "If the tool is a bot, the Wikimedia username of the bot. Do not include 'User:' or similar prefixes."
+msgstr "Se el strumento el xe un bot, el nome utensa Wikimedia del bot. No stà métarghe 'User:' o prefisi sìmiłi."
+
+#: toolhub/apps/toolinfo/models.py:595
+msgid "The software license the tool code is available under. Use a standard SPDX license identifier like 'GPL-3.0-or-later'."
+msgstr "Ła łisensa del software soto ła cuałe el còdexe del strumento el xe disponìbiłe. Dòpara un identifegador de łisensa standard SPDX cofà 'GPL-3.0-or-later'."
+
+#: toolhub/apps/toolinfo/models.py:603
+msgid "Organization(s) that sponsored the tool's development."
+msgstr "Organizasion che łe ga sponsorizà el sviłupo del strumento."
+
+#: toolhub/apps/toolinfo/models.py:610
+msgid "A string or array of strings listing technologies (programming languages, development frameworks, etc.) used in creating the tool."
+msgstr "Na stringa o na serie de stringhe che elenca łe tecnołozie (łenguaji de programasion, framework de sviłupo, ecc.) doparàe par crear el strumento."
+
+#: toolhub/apps/toolinfo/models.py:621
+msgid "A URI identifying the jsonschema for this toolinfo.json record. This should be a short uri containing only the name and revision at the end of the URI path."
+msgstr "Un URI che identìfega el jsonschema de sto record toolinfo.json. El ga da èsar un URI curto che contien soło el nome e ła revision a ła fine del percorso de l’URI."
+
+#: toolhub/apps/toolinfo/models.py:632
+msgid "The language in which this toolinfo record is written. If not set, the default value is English. Use ISO 639 language codes."
+msgstr "Ła łéngua in cui el xe scrito sto record toolinfo. Se no ła xe inpostà, el vałor predefenìo el xe l’ingleze. Dòpara i còdexi de łéngua ISO 639."
+
+#: toolhub/apps/toolinfo/models.py:642
+msgid "Origin of this tool record."
+msgstr "Orìzene de sto record del strumento."
+
+#: toolhub/apps/toolinfo/models.py:712
+msgid "Admins"
+msgstr "Aministradori"
+
+#: toolhub/apps/toolinfo/models.py:713
+msgid "Organizers and program coordinators"
+msgstr "Organizadori e coordenadori de programmi"
+
+#: toolhub/apps/toolinfo/models.py:714
+msgid "Editors and content contributors"
+msgstr "Redatori e contributori de contenuti"
+
+#: toolhub/apps/toolinfo/models.py:715
+msgid "Readers and content consumers"
+msgstr "Łetori e fruitori de contenuti"
+
+#: toolhub/apps/toolinfo/models.py:716
+msgid "Researchers"
+msgstr "Resercadori"
+
+#: toolhub/apps/toolinfo/models.py:717
+msgid "Developers"
+msgstr "Sviłupadori"
+
+#: toolhub/apps/toolinfo/models.py:720
+msgid "Articles"
+msgstr "Vozi"
+
+#: toolhub/apps/toolinfo/models.py:721
+msgid "Audio"
+msgstr "Àudio"
+
+#: toolhub/apps/toolinfo/models.py:722
+msgid "Books"
+msgstr "Łibri"
+
+#: toolhub/apps/toolinfo/models.py:724
+msgid "Data"
+msgstr "Dati"
+
+#: toolhub/apps/toolinfo/models.py:726
+msgid "Bibliographic data"
+msgstr "Dati bibliogràfeghi"
+
+#: toolhub/apps/toolinfo/models.py:727
+msgid "Categories or labels"
+msgstr "Categorìe o etichete"
+
+#: toolhub/apps/toolinfo/models.py:728
+msgid "Diffs and revision data"
+msgstr "Difarense e dati de łe revision"
+
+#: toolhub/apps/toolinfo/models.py:729
+msgid "Event data"
+msgstr "Dati de avenimenti"
+
+#: toolhub/apps/toolinfo/models.py:730
+msgid "Geographic data"
+msgstr "Dati zeogràfeghi"
+
+#: toolhub/apps/toolinfo/models.py:731
+msgid "Linguistic data"
+msgstr "Dati łinguìstighi"
+
+#: toolhub/apps/toolinfo/models.py:732
+msgid "Page metadata"
+msgstr "Metadati de pàjina"
+
+#: toolhub/apps/toolinfo/models.py:733
+msgid "Structured data"
+msgstr "Dati struturà"
+
+#: toolhub/apps/toolinfo/models.py:734
+msgid "User data"
+msgstr "Dati de l’utensa"
+
+#: toolhub/apps/toolinfo/models.py:737
+msgid "Discussions"
+msgstr "Discusion"
+
+#: toolhub/apps/toolinfo/models.py:738
+msgid "Drafts"
+msgstr "Bose"
+
+#: toolhub/apps/toolinfo/models.py:739
+msgid "Emails"
+msgstr "Email"
+
+#: toolhub/apps/toolinfo/models.py:740
+msgid "Images"
+msgstr "Imàjini"
+
+#: toolhub/apps/toolinfo/models.py:741
+msgid "Links"
+msgstr "Łigamenti"
+
+#: toolhub/apps/toolinfo/models.py:743
+msgid "Logs"
+msgstr "Registri"
+
+#: toolhub/apps/toolinfo/models.py:744
+msgid "Maps"
+msgstr "Mape"
+
+#: toolhub/apps/toolinfo/models.py:745
+msgid "References"
+msgstr "Referense"
+
+#: toolhub/apps/toolinfo/models.py:746
+msgid "Software or code"
+msgstr "Software o còdexe"
+
+#: toolhub/apps/toolinfo/models.py:747
+msgid "Templates"
+msgstr "Modełi"
+
+#: toolhub/apps/toolinfo/models.py:748
+msgid "Videos"
+msgstr "Vìdeo"
+
+#: toolhub/apps/toolinfo/models.py:749
+msgid "Watchlists"
+msgstr "Osservà spesiałi"
+
+#: toolhub/apps/toolinfo/models.py:750
+msgid "Webpages"
+msgstr "Pàjine web"
+
+#: toolhub/apps/toolinfo/models.py:751
+msgid "Wikitext"
+msgstr "Wikitesto"
+
+#: toolhub/apps/toolinfo/models.py:754
+msgid "Analysis"
+msgstr "Anàłizi"
+
+#: toolhub/apps/toolinfo/models.py:755
+msgid "Annotating and linking"
+msgstr "Anotar e cołegar"
+
+#: toolhub/apps/toolinfo/models.py:756
+msgid "Archiving and cleanup"
+msgstr "Arciviar e netar"
+
+#: toolhub/apps/toolinfo/models.py:757
+msgid "Categorizing and tagging"
+msgstr "Categorizar e metar tag"
+
+#: toolhub/apps/toolinfo/models.py:758
+msgid "Citing and referencing"
+msgstr "Sitar e referensiar"
+
+#: toolhub/apps/toolinfo/models.py:759
+msgid "Communication and supporting users"
+msgstr "Comunicasion e suporte a łe utensa"
+
+#: toolhub/apps/toolinfo/models.py:760
+msgid "Converting and formatting content"
+msgstr "Convertir e formatar contenuti"
+
+#: toolhub/apps/toolinfo/models.py:761
+msgid "Creating content"
+msgstr "Crear contenuti"
+
+#: toolhub/apps/toolinfo/models.py:762
+msgid "Deleting and reverting"
+msgstr "Cancełar e anułar canbiamenti"
+
+#: toolhub/apps/toolinfo/models.py:763
+msgid "Disambiguation"
+msgstr "Dezanbiguasion"
+
+#: toolhub/apps/toolinfo/models.py:764
+msgid "Downloading or reusing content"
+msgstr "Descargar o redoparar contenuti"
+
+#: toolhub/apps/toolinfo/models.py:765
+msgid "Editing or updating content"
+msgstr "Canbiar o ajornar contenuti"
+
+#: toolhub/apps/toolinfo/models.py:766
+msgid "Event and contest planning"
+msgstr "Pianifegar avenimenti e concorsi"
+
+#: toolhub/apps/toolinfo/models.py:767
+msgid "Hosting and maintaining tools"
+msgstr "Ospitar e mantegner strumenti"
+
+#: toolhub/apps/toolinfo/models.py:768
+msgid "Identifying policy violations"
+msgstr "Identifegar viołasion de łe regołe"
+
+#: toolhub/apps/toolinfo/models.py:769
+msgid "Identifying spam"
+msgstr "Identifegar spam"
+
+#: toolhub/apps/toolinfo/models.py:770
+msgid "Identifying vandalism"
+msgstr "Identifegar vandałismi"
+
+#: toolhub/apps/toolinfo/models.py:771
+msgid "Listing and ranking"
+msgstr "Far łiste e clasìfeghe"
+
+#: toolhub/apps/toolinfo/models.py:772
+msgid "Merging content"
+msgstr "Unir contenuti"
+
+#: toolhub/apps/toolinfo/models.py:773
+msgid "Migrating content"
+msgstr "Migrar contenuti"
+
+#: toolhub/apps/toolinfo/models.py:774
+msgid "Patrolling recent changes"
+msgstr "Controłar i ùltemi canbiamenti"
+
+#: toolhub/apps/toolinfo/models.py:775
+msgid "Project management and reporting"
+msgstr "Jestion de projeti e redasion de report"
+
+#: toolhub/apps/toolinfo/models.py:776
+msgid "Reading"
+msgstr "Łézar"
+
+#: toolhub/apps/toolinfo/models.py:777
+msgid "Recommending content"
+msgstr "Consejar contenuti"
+
+#: toolhub/apps/toolinfo/models.py:778
+msgid "Translating and localizing"
+msgstr "Tradur e łocałizar"
+
+#: toolhub/apps/toolinfo/models.py:779
+msgid "Uploading or importing"
+msgstr "Cargar o inportar"
+
+#: toolhub/apps/toolinfo/models.py:780
+msgid "User management"
+msgstr "Jestion de łe utensa"
+
+#: toolhub/apps/toolinfo/models.py:781
+msgid "Warning users"
+msgstr "Avisar łe utensa"
+
+#: toolhub/apps/toolinfo/models.py:784
+msgid "Biography"
+msgstr "Biografìa"
+
+#: toolhub/apps/toolinfo/models.py:785
+msgid "Cultural heritage"
+msgstr "Patrimonio culturałe"
+
+#: toolhub/apps/toolinfo/models.py:786
+msgid "Education"
+msgstr "Istrusion"
+
+#: toolhub/apps/toolinfo/models.py:787
+msgid "Geography and mapping"
+msgstr "Zeografìa e cartografìa"
+
+#: toolhub/apps/toolinfo/models.py:788
+msgid "GLAM"
+msgstr "GLAM"
+
+#: toolhub/apps/toolinfo/models.py:789
+msgid "History"
+msgstr "Cronoloja"
+
+#: toolhub/apps/toolinfo/models.py:790
+msgid "Language and internationalization"
+msgstr "Łéngua e internasionalizasion"
+
+#: toolhub/apps/toolinfo/models.py:791
+msgid "Outreach"
+msgstr "Promosion"
+
+#: toolhub/apps/toolinfo/models.py:792
+msgid "Science"
+msgstr "Siensa"
+
+#: toolhub/apps/toolinfo/models.py:805
+msgid "Wikidata item ID for the tool."
+msgstr "ID de l’elemento Wikidata del strumento."
+
+#: toolhub/apps/toolinfo/models.py:810
+msgid "Who is the intended user of the tool?"
+msgstr "Chi xe l’utensa a cui el strumento el xe destinà?"
+
+#: toolhub/apps/toolinfo/models.py:817
+msgid "With what type of content or data does the tool interact?"
+msgstr "Co cuał tipo de contenuti o dati interajise el strumento?"
+
+#: toolhub/apps/toolinfo/models.py:824
+msgid "What type of task does the tool help with?"
+msgstr "Par cuał tipo de attività el strumento el dà na man?"
+
+#: toolhub/apps/toolinfo/models.py:831
+msgid "Is the tool targeted at helping in a specific type of wiki project or topic area?"
+msgstr "El strumento el xe destinà a jutar inte un tipo spesìfego de projeto wiki o inte un ànbito temàtego?"
+
+#: toolhub/apps/toolinfo/serializers.py:40
+msgid "SPDX license information"
+msgstr "Informasion su ła łisensa SPDX"
+
+#: toolhub/apps/toolinfo/serializers.py:48
+msgid "SPDX license ID"
+msgstr "ID de ła łisensa SPDX"
+
+#: toolhub/apps/toolinfo/serializers.py:53
+msgid "Full name of this license"
+msgstr "Nome conpleto de sta łisensa"
+
+#: toolhub/apps/toolinfo/serializers.py:58
+msgid "Is this license approved as 'open source' by the OSI?"
+msgstr "Sta łisensa ła xe aprovà cofà 'open source' da l’OSI?"
+
+#: toolhub/apps/toolinfo/serializers.py:63
+msgid "Is this license approved as 'free software' by the FSF?"
+msgstr "Sta łisensa ła xe aprovà cofà 'free software' da ła FSF?"
+
+#: toolhub/apps/toolinfo/serializers.py:68
+msgid "Is this license considered to be outdated?"
+msgstr "Sta łisensa ła xe considerà superà?"
+
+#: toolhub/apps/toolinfo/serializers.py:72
+msgid "Community added information for a tool"
+msgstr "Informasion xontàe da ła comunità par un strumento"
+
+#: toolhub/apps/toolinfo/serializers.py:105
+msgid "Summary of community added information for a tool"
+msgstr "Resoconto de łe informasion xontàe da ła comunità par un strumento"
+
+#: toolhub/apps/toolinfo/serializers.py:120
+msgid "Update annotations"
+msgstr "Ajorna łe anotasion"
+
+#: toolhub/apps/toolinfo/serializers.py:159
+msgid "Description of a tool"
+msgstr "Descrision de un strumento"
+
+#: toolhub/apps/toolinfo/serializers.py:211
+msgid "Summary of a tool"
+msgstr "Resoconto de un strumento"
+
+#: toolhub/apps/toolinfo/serializers.py:235
+msgid "Create a tool"
+msgstr "Crea un strumento"
+
+#: toolhub/apps/toolinfo/serializers.py:301
+msgid "Update a tool"
+msgstr "Ajorna un strumento"
+
+#: toolhub/apps/toolinfo/serializers.py:332
+msgid "Tool revision."
+msgstr "Revision del strumento."
+
+#: toolhub/apps/toolinfo/serializers.py:340
+msgid "Tool revision detail."
+msgstr "Detaji de ła revision del strumento."
+
+#: toolhub/apps/toolinfo/serializers.py:378
+msgid "Tool revision difference."
+msgstr "Difarensa tra revision del strumento."
+
+#: toolhub/apps/toolinfo/validators.py:34
+#, python-format
+msgid "%(value)s is not a recognized language code."
+msgstr "%(value)s no'l xe un còdexe de łéngua reconosùo."
+
+#: toolhub/apps/toolinfo/validators.py:44
+#: toolhub/apps/toolinfo/validators.py:89
+#, python-format
+msgid "Expected a list of language codes but found %(type)s"
+msgstr "Se spetava na łista de còdexi de łéngua ma se ga catà %(type)s"
+
+#: toolhub/apps/toolinfo/validators.py:56
+#, python-format
+msgid "%(value)s is not a known SPDX license identifier."
+msgstr "%(value)s no'l xe un identifegador de łisensa SPDX conosùo."
+
+#: toolhub/apps/toolinfo/validators.py:66
+#, python-format
+msgid "Expected a url_multilingual dict but found %(type)s"
+msgstr "Se spetava un disionàrio url_multilingual ma se ga catà %(type)s"
+
+#: toolhub/apps/toolinfo/validators.py:72
+msgid "Url_multilingual missing 'language' property."
+msgstr "A Url_multilingual ghe manca ła proprietà 'language'."
+
+#: toolhub/apps/toolinfo/validators.py:79
+msgid "Url_multilingual missing 'url' property."
+msgstr "A Url_multilingual ghe manca ła proprietà 'url'."
+
+#: toolhub/apps/toolinfo/views.py:68
+msgid "Create a new tool."
+msgstr "Crea un strumento novo."
+
+#: toolhub/apps/toolinfo/views.py:73
+msgid "Info for a specific tool."
+msgstr "Informasion su un strumento spesìfego."
+
+#: toolhub/apps/toolinfo/views.py:76
+msgid "Update info for a specific tool."
+msgstr "Ajorna łe informasion par un strumento spesìfego."
+
+#: toolhub/apps/toolinfo/views.py:84
+msgid "Delete a tool."
+msgstr "Canceła un strumento."
+
+#: toolhub/apps/toolinfo/views.py:87
+msgid "List all tools."
+msgstr "Mostra tuti i strumenti."
+
+#: toolhub/apps/toolinfo/views.py:129
+msgid "Additional information for a tool."
+msgstr "Altre informasion par un strumento."
+
+#: toolhub/apps/toolinfo/views.py:143
+msgid "Update annotations for a specific tool."
+msgstr "Ajorna łe anotasion par un strumento spesìfego."
+
+#: toolhub/apps/toolinfo/views.py:201
+msgid "Restore the tool to this revision."
+msgstr "Riprìstina el strumento a sta revision."
+
+#: toolhub/apps/toolinfo/views.py:494
+msgid "Info for a specific SPDX license."
+msgstr "Informasion su na łisensa SPDX spesìfega."
+
+#: toolhub/apps/toolinfo/views.py:502
+msgid "List all SPDX licenses."
+msgstr "Mostra tute łe łisense SPDX."
+
+#: toolhub/apps/user/admin.py:37
+msgid "Personal info"
+msgstr "Informasion personałi"
+
+#: toolhub/apps/user/admin.py:39
+msgid "Permissions"
+msgstr "Permisi"
+
+#: toolhub/apps/user/admin.py:50
+msgid "Important dates"
+msgstr "Date inportanti"
+
+#: toolhub/apps/user/apps.py:26
+msgid "Toolhub user"
+msgstr "Utensa de Toolhub"
+
+#: toolhub/apps/user/models.py:36
+msgid "username"
+msgstr "nome utensa"
+
+#: toolhub/apps/user/models.py:39
+msgid "Required. 255 characters or fewer."
+msgstr "Obligatòrio. 255 caràtari o manco."
+
+#: toolhub/apps/user/models.py:42
+msgid "A user with that username already exists."
+msgstr "Ghe xe za na utensa co sto nome utensa."
+
+#: toolhub/apps/user/serializers.py:41
+msgid "Action that the user can take"
+msgstr "Asion che l’utensa ła poł far"
+
+#: toolhub/apps/user/serializers.py:46
+msgid "Subject type to check user action on"
+msgstr "Tipo de sojeto su cui controłar l’asion de l’utensa"
+
+#: toolhub/apps/user/serializers.py:51
+msgid "Criteria which restricts user action"
+msgstr "Criteri che i łimita l’asion de l’utensa"
+
+#: toolhub/apps/user/serializers.py:63
+msgid "Information about the current user"
+msgstr "Informasion su l’utensa corente"
+
+#: toolhub/apps/user/serializers.py:69
+msgid "Numeric user id"
+msgstr "ID numèrego de l’utensa"
+
+#: toolhub/apps/user/serializers.py:77
+msgid "Cross-site request forgery prevention token"
+msgstr "Token par prevenir ła fałsifegasion de richieste tra siti (CSRF)"
+
+#: toolhub/apps/user/serializers.py:82
+msgid "CASL access control rules"
+msgstr "Regołe de controło dei acesi CASL"
+
+#: toolhub/apps/user/serializers.py:94
+msgid "Information about the current locale"
+msgstr "Informasion su ła łéngua e łe inpostasion regionałi corenti"
+
+#: toolhub/apps/user/serializers.py:111
+msgid "User information"
+msgstr "Informasion su l’utensa"
+
+#: toolhub/apps/user/serializers.py:123
+msgid "Group information"
+msgstr "Informasion sul grupo"
+
+#: toolhub/apps/user/serializers.py:135
+msgid "Social authentication information for a user"
+msgstr "Informasion de autenticassion sociałe par na utensa"
+
+#: toolhub/apps/user/serializers.py:165
+msgid "Detailed user information"
+msgstr "Informasion detajàe su l’utensa"
+
+#: toolhub/apps/user/serializers.py:180
+msgid "Detailed group information"
+msgstr "Informasion detajàe sul grupo"
+
+#: toolhub/apps/user/serializers.py:198
+msgid "Owner-only API Token"
+msgstr "Token API soło par el proprietario"
+
+#: toolhub/apps/user/serializers.py:205
+msgid "Authentication token"
+msgstr "Token de autenticassion"
+
+#: toolhub/apps/user/validators.py:29
+msgid "Enter a valid username. The characters `@` and `:` are not permitted."
+msgstr "Inserisi un nome utensa vàłido. I caràtari `@` e `:` no i xe consentìi."
+
+#: toolhub/apps/user/views.py:60
+msgid "Get information about the currently logged in user."
+msgstr "Otien informasion su l’utensa che al momento ła ga fato aceso."
+
+#: toolhub/apps/user/views.py:88
+msgid "Get current locale."
+msgstr "Otien ła łocałizasion corente."
+
+#: toolhub/apps/user/views.py:99
+msgid "Set locale."
+msgstr "Inposta ła łocałizasion."
+
+#: toolhub/apps/user/views.py:117
+msgid "List all active users."
+msgstr "Mostra tute łe utensa ative."
+
+#: toolhub/apps/user/views.py:120
+msgid "Info for a specific user."
+msgstr "Informasion su na utensa spesìfega."
+
+#: toolhub/apps/user/views.py:141
+msgid "List all user groups."
+msgstr "Mostra tuti i grupi de utensa."
+
+#: toolhub/apps/user/views.py:144
+msgid "Info for a user group."
+msgstr "Informasion su un grupo de utensa."
+
+#: toolhub/apps/user/views.py:166
+msgid "Add a user to this group."
+msgstr "Xonta na utensa a sto grupo."
+
+#: toolhub/apps/user/views.py:177
+msgid "Remove a user from this group."
+msgstr "Cava na utensa da sto grupo."
+
+#: toolhub/apps/user/views.py:222
+msgid "Get authentication token."
+msgstr "Otien el token de autenticassion."
+
+#: toolhub/apps/user/views.py:225
+msgid "Create authentication token."
+msgstr "Crea token de autenticassion."
+
+#: toolhub/apps/user/views.py:228
+msgid "Delete authentication token."
+msgstr "Canceła el token de autenticassion."
+
+#: toolhub/apps/versioned/apps.py:26
+msgid "Versioned"
+msgstr "Co version"
+
+#: toolhub/apps/versioned/exceptions.py:28
+msgid "Failed to apply patch."
+msgstr "No se ga podesto aplicar ła patch."
+
+#: toolhub/apps/versioned/exceptions.py:35
+msgid "Current revision cannot be hidden."
+msgstr "Ła revision corente no ła poł èsar sconta."
+
+#: toolhub/apps/versioned/exceptions.py:43
+msgid "Revision is already marked as patrolled."
+msgstr "Ła revision ła xe za segnà cofà controłà."
+
+#: toolhub/apps/versioned/exceptions.py:51
+msgid "Missing content for one or more revisions."
+msgstr "Manca el contenuto de na o pì revision."
+
+#: toolhub/apps/versioned/models.py:42 toolhub/apps/versioned/serializers.py:69
+msgid "Has this revision been marked as hidden?"
+msgstr "Sta revision ła xe stà segnà cofà sconta?"
+
+#: toolhub/apps/versioned/models.py:47 toolhub/apps/versioned/serializers.py:75
+msgid "Has this revision been reviewed by a patroller?"
+msgstr "Sta revision ła xe stà controłà da na utensa co permisi de controło?"
+
+#: toolhub/apps/versioned/schema.py:21
+msgid "unique identifier of the version"
+msgstr "identifegador ùnego de ła version"
+
+#: toolhub/apps/versioned/schema.py:26
+msgid "unique identifier of the content being versioned"
+msgstr "identifegador ùnego del contenuto de cui se tien łe version"
+
+#: toolhub/apps/versioned/schema.py:31
+msgid "title describing the content being versioned"
+msgstr "tìtoło che descrive el contenuto de cui se tien łe version"
+
+#: toolhub/apps/versioned/schema.py:36
+msgid "RFC 6902 application/json-patch+json data"
+msgstr "Dati application/json-patch+json RFC 6902"
+
+#: toolhub/apps/versioned/schema.py:39
+msgid "RFC 6902 JSON patch operation"
+msgstr "Oparasion de patch JSON RFC 6902"
+
+#: toolhub/apps/versioned/schema.py:44
+msgid "The operation to be performed"
+msgstr "L’oparasion da eseguir"
+
+#: toolhub/apps/versioned/schema.py:50
+msgid "JSON-Pointer to location within document where operation is performed."
+msgstr "JSON-Pointer a ła pozision intel documento ndove che vien eseguìa l’oparasion."
+
+#: toolhub/apps/versioned/schema.py:56
+msgid "The value to add, replace, or test."
+msgstr "El vałor da xontar, sostituir o testar."
+
+#: toolhub/apps/versioned/schema.py:62
+msgid "JSON-Pointer to location within document to move or copy the value from."
+msgstr "JSON-Pointer a ła pozision intel documento da ndove spostar o copiar el vałor."
+
+#: toolhub/apps/versioned/serializers.py:51
+msgid "A unique integer value identifying this revision."
+msgstr "Un vałor intero ùnego che identìfega sta revision."
+
+#: toolhub/apps/versioned/serializers.py:63
+msgid "Comment by the user for the revision."
+msgstr "Comento de l’utensa par ła revision."
+
+#: toolhub/apps/versioned/serializers.py:81
+msgid "Content type of the revision."
+msgstr "Tipo de contenuto de ła revision."
+
+#: toolhub/apps/versioned/serializers.py:157
+msgid "username removed"
+msgstr "nome utensa cavà"
+
+#: toolhub/apps/versioned/serializers.py:158
+msgid "edit summary removed"
+msgstr "ogjeto del canbiamento cavà"
+
+#: toolhub/apps/versioned/views.py:40
+msgid "Only show recent changes by the given user."
+msgstr "Mostra soło i ùltemi canbiamenti de l’utensa indicà."
+
+#: toolhub/apps/versioned/views.py:45
+msgid "Only show recent changes for the given target type."
+msgstr "Mostra soło i ùltemi canbiamenti par el tipo de destinasion indicà."
+
+#: toolhub/apps/versioned/views.py:50
+msgid "Only show recent changes where suppressed field is either true or false"
+msgstr "Mostra soło i ùltemi canbiamenti ndove che el canpo suppressed el xe vero o fałso"
+
+#: toolhub/apps/versioned/views.py:57
+msgid "Only show recent changes where patrolled field is either true or false"
+msgstr "Mostra soło i ùltemi canbiamenti ndove che el canpo patrolled el xe vero o fałso"
+
+#: toolhub/apps/versioned/views.py:63
+msgid "Only show recent changes within this time range"
+msgstr "Mostra soło i ùltemi canbiamenti inte sto intervało de tenpo"
+
+#: toolhub/apps/versioned/views.py:68
+msgid "Get a paginated list of all revisions."
+msgstr "Otien na łista pajinà de tute łe revision."
+
+#: toolhub/fields.py:40
+msgid "Enter a valid value conforming to the JSON Schema."
+msgstr "Inserisi un vałor vàłido conforme al JSON Schema."
+
+#: toolhub/openapi.py:36
+msgid "API error"
+msgstr "Eror de l’API"
+
+#: toolhub/serializers.py:112
+msgid "Edit summary"
+msgstr "Ogjeto del canbiamento"
+
+#: toolhub/serializers.py:113
+msgid "Description of the changes you are making."
+msgstr "Descrision dei canbiamenti che te si drio far."
+
+#: toolhub/serializers.py:124
+msgid "Comment describing an action."
+msgstr "Comento che descrive na asion."
+
+#: toolhub/settings.py:458
+msgid "Read scope"
+msgstr "Ànbito de łetura"
+
+#: toolhub/settings.py:459
+msgid "Write scope"
+msgstr "Ànbito de scritura"
+
+#: toolhub/settings.py:488
+#, optional
+msgid "Toolhub API"
+msgstr ""
+
+#: toolhub/templates/oauth2_provider/authorize.html:8
+#, python-format
+msgid "Authorize %(app_name)s?"
+msgstr "Autorizar %(app_name)s?"
+
+#: toolhub/templates/oauth2_provider/authorize.html:15
+msgid "Application requires the following permissions"
+msgstr "L’ap ła domanda sti permisi"
+
+#: toolhub/templates/oauth2_provider/authorize.html:25
+msgid "Cancel"
+msgstr "Anuła"
+
+#: toolhub/templates/oauth2_provider/authorize.html:26
+msgid "Authorize"
+msgstr "Autoriza"
+
+#: toolhub/templates/oauth2_provider/authorize.html:32
+#, python-format
+msgid "Error: %(message)s"
+msgstr "Eror: %(message)s"
+
+#: toolhub/templates/oauth2_provider/base.html:22
+#, optional
+msgid "Toolhub"
+msgstr ""
+
+#: vue/serializers.py:26
+msgid "Information used on the Toolhub Home view."
+msgstr "Informasion doparàe inte ła vista Prinsipio de Toolhub."
+
+#: vue/serializers.py:32
+msgid "Count of tools known to Toolhub."
+msgstr "Nùmaro de strumenti conosùi da Toolhub."
+
+#: vue/serializers.py:36
+msgid "Date and time of most recent crawler run."
+msgstr "Data e ora de l’ùltema esecusion del crawler."
+
+#: vue/serializers.py:41
+msgid "Number of tools added or updated in the most recent crawler run."
+msgstr "Nùmaro de strumenti xontà o ajornà inte l’ùltema esecusion del crawler."
+
+#: vue/templates/vue/base.html:21
+msgid "Toolhub's user interface requires JavaScript to be enabled."
+msgstr "L’interfasa utensa de Toolhub ła domanda che JavaScript el sipia ativà."
+
+#: vue/templates/vue/main.html:9
+msgid "LOADING"
+msgstr "CARGA IN CORSO"
+
+#: vue/views.py:47
+msgid "Get information used on the Toolhub Home view."
+msgstr "Otien łe informasion doparàe inte ła vista Prinsipio de Toolhub."
+
